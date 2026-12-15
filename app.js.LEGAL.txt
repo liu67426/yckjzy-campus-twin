@@ -1,0 +1,46 @@
+Bundled license information:
+
+three/build/three.core.js:
+three/build/three.module.js:
+  /**
+   * @license
+   * Copyright 2010-2025 Three.js Authors
+   * SPDX-License-Identifier: MIT
+   */
+
+lucide/dist/esm/createElement.js:
+lucide/dist/esm/replaceElement.js:
+lucide/dist/esm/defaultAttributes.js:
+lucide/dist/esm/icons/box.js:
+lucide/dist/esm/icons/building-2.js:
+lucide/dist/esm/icons/chevron-left.js:
+lucide/dist/esm/icons/chevron-right.js:
+lucide/dist/esm/icons/chevron-up.js:
+lucide/dist/esm/icons/circle-help.js:
+lucide/dist/esm/icons/clipboard-list.js:
+lucide/dist/esm/icons/cloud-sun.js:
+lucide/dist/esm/icons/download.js:
+lucide/dist/esm/icons/file-up.js:
+lucide/dist/esm/icons/images.js:
+lucide/dist/esm/icons/landmark.js:
+lucide/dist/esm/icons/map-pin.js:
+lucide/dist/esm/icons/map.js:
+lucide/dist/esm/icons/maximize-2.js:
+lucide/dist/esm/icons/minus.js:
+lucide/dist/esm/icons/navigation.js:
+lucide/dist/esm/icons/pen-line.js:
+lucide/dist/esm/icons/plus.js:
+lucide/dist/esm/icons/ruler.js:
+lucide/dist/esm/icons/scan.js:
+lucide/dist/esm/icons/school.js:
+lucide/dist/esm/icons/search.js:
+lucide/dist/esm/icons/trees.js:
+lucide/dist/esm/icons/trophy.js:
+lucide/dist/esm/icons/x.js:
+lucide/dist/esm/lucide.js:
+  /**
+   * @license lucide v0.468.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
